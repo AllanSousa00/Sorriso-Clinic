@@ -26,7 +26,6 @@ A aplicacao funciona sem banco externo nesta versao: os dados de pacientes, agen
 - `src\br\com\sorrisoclinic\Payment.java`: cobrança e regras de pagamento.
 - `src\br\com\sorrisoclinic\Invoice.java`: nota de serviço simulada.
 - `src\br\com\sorrisoclinic\ReceiptPdf.java`: recibo visual em PDF.
-- `src\br\com\sorrisoclinic\PresentationPdf.java`: gerador dos dois guias de apresentação.
 - `src\br\com\sorrisoclinic\PaymentMethod.java` e `PaymentStatus.java`: opções e estados do pagamento.
 - `src\br\com\sorrisoclinic\app.css`: identidade visual da aplicacao.
 - `rodar.cmd`: compilacao e execucao local.
@@ -40,14 +39,5 @@ Pagamentos podem ficar como `Pendente`, `Parcial`, `Pago` ou `Cancelado`. O dash
 ## Documentos
 
 Depois de confirmar um pagamento, é possível emitir uma nota de serviço simulada, visualizar novamente, salvar em `.txt` e gerar um recibo acadêmico visual em `.pdf`. O recibo tem cabeçalho da clínica, paciente, atendimento, resumo financeiro, forma de pagamento, declaração, assinatura e rodapé acadêmico. Depois de salvar, o sistema oferece abrir o arquivo no aplicativo padrão. Cada pagamento só recebe uma nota; uma nota de pagamento cancelado fica marcada como `CANCELADA`.
-
-## Material de apresentação
-
-O projeto também gera dois guias completos, separados por responsabilidade:
-
-- `APRESENTADORA_1_SORRISO_CLINIC.pdf`: projeto, Java, JavaFX, dashboard, pacientes e agenda.
-- `APRESENTADORA_2_SORRISO_CLINIC.pdf`: financeiro, pagamentos, nota simulada e recibo PDF.
-
-Para recriar os guias após mudanças no código, compile o projeto e execute `java -cp out br.com.sorrisoclinic.PresentationPdf`.
 
 PIX, cartões, boleto e emissão fiscal são simulações desenvolvidas exclusivamente para fins acadêmicos. O sistema não processa pagamentos reais e não emite documentos fiscais com validade legal. CNPJ, endereço, chave PIX, códigos e linhas digitáveis exibidos são fictícios.
