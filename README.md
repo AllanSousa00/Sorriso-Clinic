@@ -41,3 +41,7 @@ Pagamentos podem ficar como `Pendente`, `Parcial`, `Pago` ou `Cancelado`. O dash
 Depois de confirmar um pagamento, é possível emitir uma nota de serviço simulada, visualizar novamente, salvar em `.txt` e gerar um recibo acadêmico visual em `.pdf`. O recibo tem cabeçalho da clínica, paciente, atendimento, resumo financeiro, forma de pagamento, declaração, assinatura e rodapé acadêmico. Depois de salvar, o sistema oferece abrir o arquivo no aplicativo padrão. Cada pagamento só recebe uma nota; uma nota de pagamento cancelado fica marcada como `CANCELADA`.
 
 PIX, cartões, boleto e emissão fiscal são simulações desenvolvidas exclusivamente para fins acadêmicos. O sistema não processa pagamentos reais e não emite documentos fiscais com validade legal. CNPJ, endereço, chave PIX, códigos e linhas digitáveis exibidos são fictícios.
+
+## Créditos, licenças e políticas
+
+Consulte [CREDITOS_E_DIREITOS.md](CREDITOS_E_DIREITOS.md) para créditos, autoria, termos dos recursos de terceiros e observações sobre direitos de uso.
